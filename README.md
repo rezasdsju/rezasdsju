@@ -73,9 +73,10 @@ A full-stack rental marketplace where customers discover, favorite and book equi
 
 ## Currently Working On
 
-- Building multi-role web applications with **Next.js, TypeScript, and Node.js**
-- Designing clean REST APIs and role-based access flows
-- Shipping production-ready features and refining UI/UX workflows
+- Building scalable full-stack web applications using **Next.js, React, TypeScript, and Node.js**
+- Developing secure REST APIs, authentication systems, and role-based access control
+- Working with **MongoDB, PostgreSQL, and Django** to build reliable backend solutions
+- Improving application performance, UI/UX, and code quality while delivering production-ready features
 
 ---
 
