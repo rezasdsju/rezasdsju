@@ -52,7 +52,7 @@ A full-stack rental marketplace where customers discover, favorite and book equi
 - Stripe Checkout with payment verification and automatic booking status updates
 - Owner earnings and admin booking analytics, with admin approval of listings
 
-**Stack:** Next.js · TypeScript · Tailwind CSS · Express.js · MongoDB · Better Auth · JWT · Stripe
+**Tech Stack:** Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, JWT, Stripe
 
 [Live Demo](https://equiprent-client-rk.vercel.app/) · [Frontend Code](https://github.com/rezasdsju/equiprent-client) · [Backend Code](https://github.com/rezasdsju/equiprent-server)
 
