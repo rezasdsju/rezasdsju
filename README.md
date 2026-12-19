@@ -42,19 +42,20 @@ I'm a full-stack developer who enjoys turning ideas into end-to-end, working pro
 
 ## Featured Project
 
-### 🏗️ EquipRent: Equipment Rental Marketplace
+### 🌾 KrishiHaat: Farm-to-Home Harvest Marketplace
 
-A full-stack rental marketplace where customers discover, favorite and book equipment, owners manage their listings and bookings, and admins oversee the whole platform. Payments run through Stripe Checkout, and the backend secures every request with JWT verification and role-based middlewares (`verifyToken`, `verifyRenter`, `verifyOwner`, `verifyAdmin`).
+A harvest pre-order marketplace that connects buyers with verified Bangladeshi farmer groups. It has three roles: Buyers pre-order crops, Operators list and manage harvest batches, and Admins verify operators and oversee the platform. The Express API verifies every request with a JWT and re-checks the user's role against MongoDB, so forged role claims are rejected.
 
 **Highlights:**
-- Separate Customer, Owner and Admin dashboards with role-based access control
-- Equipment search, filtering and sorting, plus favorites and rental history
-- Stripe Checkout with payment verification and automatic booking status updates
-- Owner earnings and admin booking analytics, with admin approval of listings
+- Role-based access control (Buyer, Operator, Admin) with live account checks on every request
+- Atomic stock decrement that prevents overselling when many buyers order at once
+- SSLCommerz payments with server-side validation and idempotent callback handling
+- English/Bangla interface (630+ translated strings), dark mode, and server-side search, filter, sort and pagination synced to the URL
+- MongoDB aggregation dashboards, plus a Gemini-powered Harvest Assistant grounded in live in-stock batches
 
-**Tech Stack:** Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, JWT, Stripe
+**Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, next-intl, Express 5, MongoDB/Mongoose, Better Auth, JWT, Zod, SSLCommerz, Google Gemini
 
-[Live Demo](https://equiprent-client-rk.vercel.app/) · [Frontend Code](https://github.com/rezasdsju/equiprent-client) · [Backend Code](https://github.com/rezasdsju/equiprent-server)
+[Live Demo](https://krishihaat-web-rk.vercel.app/) · [API](https://krishihaat-server-rk.vercel.app/) · [Code](https://github.com/rezasdsju/krishihaat)
 
 ---
 
@@ -62,12 +63,12 @@ A full-stack rental marketplace where customers discover, favorite and book equi
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
+| **EquipRent** | Equipment rental marketplace with Customer, Owner and Admin dashboards, Stripe Checkout payments, and JWT-secured role-based APIs | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, JWT, Stripe | [Demo](https://equiprent-client-rk.vercel.app/) · [Frontend](https://github.com/rezasdsju/equiprent-client) · [Backend](https://github.com/rezasdsju/equiprent-server) |
 | **HelpHive** | Volunteer platform where people create, browse and join local social service events, with ownership-based event management and JWT-verified requests | Next.js, TypeScript, Express.js, MongoDB, Better Auth, JWT | [Demo](https://helphive-community-indol.vercel.app/) · [Frontend](https://github.com/rezasdsju/helphive-client) · [Backend](https://github.com/rezasdsju/helphive-server) |
 | **HireLoop** | Job portal where users search jobs, recruiters submit job posts, and admins review, approve and manage all listings | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Better Auth, MongoDB | [Demo](https://hireloop-jobs-board.vercel.app/) · [Frontend](https://github.com/rezasdsju/hireloop-client) |
 | **Bazar-Sodai** | Online grocery platform with a React frontend powered by a Django REST Framework backend | React, Django REST Framework, Python, JavaScript | [Demo](https://bazar-sodai-frontend-ten.vercel.app/) · [Code](https://github.com/rezasdsju/ecommerce-project-drf-react) |
 | **Bazar-Dor** | Price tracking app for essential products | Next.js, Better Auth, MongoDB | [Demo](https://bazar-dor-two.vercel.app/) · [Code](https://github.com/rezasdsju/bazar-dor) |
 | **Fit-Log** | Workout tracker to explore workouts, create plans and save favorites | Next.js, TypeScript, Tailwind CSS | [Demo](https://fit-log-weld-xi.vercel.app/) · [Code](https://github.com/rezasdsju/fit-log) |
-| **Book Vibe** | Book manager with Read List, Wish List, sorting and reading progress charts | Next.js, TypeScript, Tailwind CSS | [Demo](https://book-vibe-b1db.vercel.app/) · [Code](https://github.com/rezasdsju/book-vibe) |
 
 ---
 
