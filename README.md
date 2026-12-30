@@ -93,9 +93,9 @@ A harvest pre-order marketplace that connects buyers with verified Bangladeshi f
 
 ## Get in Touch
 
-- 📄 Resume: [View My Resume](https://drive.google.com/file/d/1EASQoe87aGeb-uh3ApZUrF667qZrWYft/view?usp=sharing)
-- 🌐 Portfolio: [rezaul-karim-rifat-portfolio.vercel.app](https://rezaul-karim-rifat-portfolio.vercel.app/)
-- 💻 GitHub: [@rezasdsju](https://github.com/rezasdsju)
+- 📄 Resume: <a href="https://drive.google.com/file/d/1EASQoe87aGeb-uh3ApZUrF667qZrWYft/view?usp=sharing" target="_blank" rel="noopener noreferrer">View My Resume</a>
+- 🌐 Portfolio: <a href="https://rezaul-karim-rifat-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">rezaul-karim-rifat-portfolio.vercel.app</a>
+- 💻 GitHub: <a href="https://github.com/rezasdsju" target="_blank" rel="noopener noreferrer">@rezasdsju</a>
 
 <p align="center">
   <i>Open to feedback, collaboration and new opportunities.</i>
