@@ -42,20 +42,21 @@ I'm a full-stack developer who enjoys turning ideas into end-to-end, working pro
 
 ## Featured Project
 
-### 🌾 KrishiHaat: Farm-to-Home Harvest Marketplace
+### 📚 SHUNNO: Exam & Question Bank Platform
 
-A harvest pre-order marketplace that connects buyers with verified Bangladeshi farmer groups. It has three roles: Buyers pre-order crops, Operators list and manage harvest batches, and Admins verify operators and oversee the platform. The Express API verifies every request with a JWT and re-checks the user's role against MongoDB, so forged role claims are rejected.
+An exam preparation platform for job, admission, SSC and HSC candidates, with a question bank, practice sessions and instant exams. It has student and admin roles, with admins managing users, questions, academics and study materials.
 
 **Highlights:**
-- Role-based access control (Buyer, Operator, Admin) with live account checks on every request
-- Atomic stock decrement that prevents overselling when many buyers order at once
-- SSLCommerz payments with server-side validation and idempotent callback handling
-- English/Bangla interface (630+ translated strings), dark mode, and server-side search, filter, sort and pagination synced to the URL
-- MongoDB aggregation dashboards, plus a Gemini-powered Harvest Assistant grounded in live in-stock batches
+- Question Bank and Practice mode with answer review
+- Server-scored instant exams (1–50 questions) with student stats and ranking
+- Learn Module with user-submitted entries, admin approval, feedback and voice-to-text
+- Notes & PDF Library, plus SHUNNO AI powered by Gemini
+- Email/password and optional Google sign-in with mandatory email verification
+- Installable PWA with notifications, search and dark mode
 
-**Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, next-intl, Express 5, MongoDB/Mongoose, Better Auth, JWT, Zod, SSLCommerz, Google Gemini
+**Tech Stack:** Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, next-intl, Express.js, MongoDB, Zod, Better Auth, Resend, Supabase Storage, Google Gemini
 
-[Live Demo](https://krishihaat-web-rk.vercel.app/) · [API](https://krishihaat-server-rk.vercel.app/) · [Code](https://github.com/rezasdsju/krishihaat)
+[Live Demo](https://shunno.top/) · [API](https://shunno-api.vercel.app/)
 
 ---
 
@@ -63,12 +64,12 @@ A harvest pre-order marketplace that connects buyers with verified Bangladeshi f
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
+| **KrishiHaat** | Farm-to-home harvest pre-order marketplace connecting buyers with verified Bangladeshi farmer groups, with Buyer, Operator and Admin roles, SSLCommerz payments and an English/Bangla interface | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, JWT, SSLCommerz, Google Gemini | [Demo](https://krishihaat-web-rk.vercel.app/) · [API](https://krishihaat-server-rk.vercel.app/) · [Code](https://github.com/rezasdsju/krishihaat) |
 | **EquipRent** | Equipment rental marketplace with Customer, Owner and Admin dashboards, Stripe Checkout payments, and JWT-secured role-based APIs | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, JWT, Stripe | [Demo](https://equiprent-client-rk.vercel.app/) · [Frontend](https://github.com/rezasdsju/equiprent-client) · [Backend](https://github.com/rezasdsju/equiprent-server) |
 | **HelpHive** | Volunteer platform where people create, browse and join local social service events, with ownership-based event management and JWT-verified requests | Next.js, TypeScript, Express.js, MongoDB, Better Auth, JWT | [Demo](https://helphive-community-indol.vercel.app/) · [Frontend](https://github.com/rezasdsju/helphive-client) · [Backend](https://github.com/rezasdsju/helphive-server) |
 | **HireLoop** | Job portal where users search jobs, recruiters submit job posts, and admins review, approve and manage all listings | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Better Auth, MongoDB | [Demo](https://hireloop-jobs-board.vercel.app/) · [Frontend](https://github.com/rezasdsju/hireloop-client) |
 | **Bazar-Sodai** | Online grocery platform with a React frontend powered by a Django REST Framework backend | React, Django REST Framework, Python, JavaScript | [Demo](https://bazar-sodai-frontend-ten.vercel.app/) · [Code](https://github.com/rezasdsju/ecommerce-project-drf-react) |
 | **Bazar-Dor** | Price tracking app for essential products | Next.js, Better Auth, MongoDB | [Demo](https://bazar-dor-two.vercel.app/) · [Code](https://github.com/rezasdsju/bazar-dor) |
-| **Fit-Log** | Workout tracker to explore workouts, create plans and save favorites | Next.js, TypeScript, Tailwind CSS | [Demo](https://fit-log-weld-xi.vercel.app/) · [Code](https://github.com/rezasdsju/fit-log) |
 
 ---
 
